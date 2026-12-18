@@ -1,0 +1,16 @@
+{
+  "name": "Kombi-prijevoz.com",
+  "domain": "https://kombi-prijevoz.com",
+  "phone": "",
+  "phoneHref": "",
+  "email": "",
+  "hours": "",
+  "company": "",
+  "languages": [
+    {
+      "code": "HR",
+      "name": "Hrvatski",
+      "url": "/"
+    }
+  ]
+}

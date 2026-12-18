@@ -1,0 +1,10 @@
+{
+  "name": "kombi-prijevoz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kombi prijevoz i selidbe – statički web s landing stranicama za gradove, selidbe i rute (kombi-prijevoz.com)",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "node scripts/build.js && node scripts/check.js"
+  }
+}
